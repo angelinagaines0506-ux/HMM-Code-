@@ -1,0 +1,6 @@
+name: hmm_gene_prediction
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - numpy

@@ -1,7 +1,10 @@
-# HMM-Code-
+# CpG island Prediction using Hidden Markov Model
 
-README file with setup instructions and dependencies
+## Project Description
+The goal of this project is to implement a machine learning model, specifically a Hidden Markov Model, to predict the CpG island regions from unknown raw DNA sequences. Implementation details are provided in the `HMM_CPG_prediction.ipynb`
 
-
-### Set up
-Obtained a piece of 
+## Installation Instructions
+2. Create a conda environment for this module and install dependencies into the environment:
+    `conda env create -f environment.yml`
+3. Activate the conda environment:
+    `conda activate hmm_gene_prediction`
